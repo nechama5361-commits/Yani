@@ -1,0 +1,29 @@
+/* button{
+    width: 50px;
+    height: 50px;
+    background-color:cadetblue;
+} */
+#n49{
+    background-color: rgb(23, 74, 119);
+
+}
+#nnn{
+    
+    color: #000;
+    position: absolute;
+    right: 250px;
+}
+h1{
+    position: relative;
+    width: min-content;
+    right: 50px;
+    direction: rtl;
+}
+body{
+    text-align: center;
+    align-items: center;
+    background-size: 100%;
+}
+#t{
+    text-align: center;
+}
